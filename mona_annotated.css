@@ -1,0 +1,645 @@
+/* Import Google Fonts 'Merriweather' (weight 700) and 'Roboto' for typography */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap');
+
+/* Apply 'Merriweather' font to heading elements for consistent typography */
+h1,
+h2,
+h3 {
+    font-family: 'Merriweather', serif; /* Set font-family for headings to Merriweather */
+}
+
+/* Apply 'Roboto' font to body, paragraph, and anchor elements for consistent typography */
+body,
+p,
+a {
+    font-family: 'Roboto', sans-serif; /* Set font-family for body, paragraphs, and links to Roboto */
+}
+
+/* Reset default margins and padding for all elements to ensure consistent spacing */
+* {
+    margin: 0; /* Remove default margin for all elements */
+    padding: 0; /* Remove default padding for all elements */
+}
+
+/* Style unordered lists to remove default bullet points and spacing */
+ul {
+    list-style-type: none; /* Remove default bullet points from unordered lists */
+    margin: 0; /* Remove default margin for unordered lists */
+    padding: 0; /* Remove default padding for unordered lists */
+}
+
+/* Remove default underline from anchor tags for cleaner link appearance */
+a {
+    text-decoration: none; /* Remove default underline from links */
+}
+
+/* Style the top header section with a black background and white text */
+.top-header {
+    background-color: black; /* Set background color to black */
+    color: white; /* Set text color to white */
+    border-bottom: 2px solid gray; /* Add a 2px gray border at the bottom */
+}
+
+/* Style Font Awesome icons within the top header */
+.top-header .fa {
+    padding-top: 20px; /* Add 20px padding to the top of Font Awesome icons */
+    padding-right: 10px; /* Add 10px padding to the right of Font Awesome icons */
+    color: rgb(203, 181, 82); /* Set icon color to a specific shade of gold */
+}
+
+/* Style the middle header section with a black background and fixed height */
+.mid-header {
+    background-color: black; /* Set background color to black */
+    height: 80px; /* Set fixed height to 80px */
+    line-height: 40px; /* Center content vertically with 40px line height */
+}
+
+/* Style the bars icon for mobile navigation */
+.bars {
+    text-align: center; /* Center the bars icon horizontally */
+    color: rgb(197, 161, 59); /* Set icon color to a shade of gold */
+    display: none; /* Hide the bars icon by default (shown on mobile) */
+    cursor: pointer; /* Change cursor to pointer on hover for interactivity */
+}
+
+/* Style Font Awesome icons within the bars element */
+.bars .fa {
+    padding-right: 10px; /* Add 10px padding to the right of the icon */
+}
+
+/* Style the close icon for mobile navigation */
+.close {
+    color: white; /* Set close icon color to white */
+    cursor: pointer; /* Change cursor to pointer on hover for interactivity */
+    padding-right: 20px; /* Add 20px padding to the right */
+    font-size: 25px; /* Set font size to 25px for visibility */
+    text-align: right; /* Align the close icon to the right */
+    display: none; /* Hide the close icon by default (shown on mobile) */
+}
+
+/* Style the main menu as a flex container for horizontal layout */
+.main-menu {
+    display: flex; /* Use flexbox for horizontal menu layout */
+    box-sizing: border-box; /* Include padding and border in element's width */
+    justify-content: center; /* Center menu items horizontally */
+}
+
+/* Style list items within the main menu */
+.main-menu > li {
+    position: relative; /* Set position to relative for absolute positioning of sub-menus */
+}
+
+/* Style anchor tags within main menu list items */
+.main-menu > li > a {
+    padding: 15px 20px; /* Add 15px top/bottom and 20px left/right padding */
+}
+
+/* Style all anchor tags within the main menu */
+.main-menu a {
+    color: white; /* Set text color to white */
+    display: block; /* Make links block-level for full clickable area */
+    font-weight: bold; /* Set font weight to bold for emphasis */
+}
+
+/* Style the first list item’s anchor tag in the main menu */
+.main-menu > li:first-child a {
+    color: rgb(203, 181, 82); /* Set text color to a shade of gold for the first menu item */
+}
+
+/* Change anchor tag color on hover for main menu items */
+.main-menu > li:hover > a {
+    color: rgb(203, 181, 82); /* Change text color to gold on hover */
+}
+
+/* Style the sub-menu dropdown */
+.sub-menu {
+    position: absolute; /* Position sub-menu absolutely relative to parent */
+    min-width: 100px; /* Set minimum width to 100px */
+    left: 0; /* Align sub-menu to the left of parent */
+    right: 0; /* Align sub-menu to the right of parent */
+    top: 48.4px; /* Position sub-menu 48.4px from the top */
+    background-color: black; /* Set background color to black */
+    display: none; /* Hide sub-menu by default */
+    z-index: 1; /* Ensure sub-menu appears above other content */
+}
+
+/* Style list items within the sub-menu */
+.sub-menu li {
+    padding: 15px 15px; /* Add 15px padding to sub-menu items */
+    border-bottom: 1px solid white; /* Add a 1px white border at the bottom of each item */
+}
+
+/* Show sub-menu when its parent list item is hovered */
+.main-menu > li:hover .sub-menu {
+    display: block; /* Display sub-menu on hover */
+}
+
+/* Change anchor tag color in sub-menu on hover */
+.sub-menu > li:hover a {
+    color: gold; /* Change text color to gold on hover */
+}
+
+/* Style the "go to top" button */
+.go-to-top {
+    position: fixed; /* Fix button position relative to the viewport */
+    width: 40px; /* Set button width to 40px */
+    height: 40px; /* Set button height to 40px */
+    border-radius: 50%; /* Make button circular */
+    color: white; /* Set text/icon color to white */
+    font-weight: bold; /* Set font weight to bold */
+    text-align: center; /* Center content horizontally */
+    line-height: 40px; /* Center content vertically */
+    background-color: rgba(0, 61, 5, 0.6); /* Set semi-transparent dark green background */
+    z-index: 10; /* Ensure button appears above other content */
+    right: 20px; /* Position 20px from the right edge */
+    bottom: 20px; /* Position 20px from the bottom edge */
+    cursor: pointer; /* Change cursor to pointer on hover */
+    display: none; /* Hide button by default */
+}
+
+/* Style images in the home section */
+.home img {
+    height: 700px; /* Set image height to 700px */
+    z-index: 0; /* Set low z-index to place image behind other elements */
+}
+
+/* Style text overlay in the home section */
+.text {
+    position: absolute; /* Position text absolutely over the image */
+    margin-bottom: 30px; /* Add 30px bottom margin */
+    text-align: center; /* Center text horizontally */
+    z-index: 2; /* Place text above the image */
+    top: 50%; /* Position vertically at 50% from the top */
+    left: 50%; /* Position horizontally at 50% from the left */
+    transform: translate(-50%, -50%); /* Center text both vertically and horizontally */
+}
+
+/* Style h1 elements within the text overlay */
+.text h1 {
+    margin-left: auto; /* Center h1 horizontally */
+    margin-right: auto; /* Center h1 horizontally */
+    margin-bottom: 30px; /* Add 30px bottom margin */
+    padding: 12px; /* Add 12px padding around the text */
+    width: 80%; /* Set width to 80% of the parent */
+    color: rgb(197, 161, 59); /* Set text color to a shade of gold */
+    background-color: rgba(248, 248, 248, 0.7); /* Set semi-transparent light gray background */
+}
+
+/* Style paragraph elements within the text overlay */
+.text p {
+    padding: 12px; /* Add 12px padding around the text */
+    width: 100%; /* Set width to 100% of the parent */
+    color: black; /* Set text color to black */
+    background-color: rgba(248, 248, 248, 0.8); /* Set semi-transparent light gray background */
+}
+
+/* Style carousel captions globally */
+.carousel-caption-global {
+    top: 50%; /* Position vertically at 50% from the top */
+    transform: translateY(-50%); /* Center captions vertically */
+    z-index: 10; /* Place captions above other elements */
+    pointer-events: none; /* Prevent captions from intercepting mouse events */
+}
+
+/* Style the intro section */
+.intro_section {
+    margin-top: 80px; /* Add 80px top margin for spacing */
+    text-align: center; /* Center content horizontally */
+}
+
+/* Style images in the intro section */
+.intro_section img {
+    width: 100%; /* Set image width to 100% of the parent */
+    height: 350px; /* Set fixed image height to 350px */
+}
+
+/* Style h3 elements in the intro section */
+.intro_section h3 {
+    color: gray; /* Set text color to gray */
+}
+
+/* Style the intro text container */
+.introText {
+    position: relative; /* Set position to relative for potential absolute children */
+    padding: 50px; /* Add 50px padding around the content */
+}
+
+/* Style the service section */
+.service_section {
+    background-color: black; /* Set background color to black */
+    margin-top: 80px; /* Add 80px top margin for spacing */
+    padding-bottom: 50px; /* Add 50px bottom padding */
+    text-align: center; /* Center content horizontally */
+}
+
+/* Style h1 elements in the service section */
+.service_section h1 {
+    padding-top: 50px; /* Add 50px top padding */
+    padding-bottom: 20px; /* Add 20px bottom padding */
+    color: rgb(205, 182, 84); /* Set text color to a shade of gold */
+    font-weight: bold; /* Set font weight to bold */
+}
+
+/* Style paragraph elements in the service section */
+.service_section p {
+    color: white; /* Set text color to white */
+    font-weight: bold; /* Set font weight to bold */
+    padding-bottom: 30px; /* Add 30px bottom padding */
+}
+
+/* Style cards in the service section */
+.service_section .card {
+    border: none; /* Remove default border */
+    min-height: 480px; /* Set minimum height to 480px */
+    border-radius: 0; /* Remove border radius for sharp corners */
+}
+
+/* Style images in the service section */
+.service_section img {
+    border-radius: 0; /* Remove border radius for sharp corners */
+}
+
+/* Style paragraphs within card bodies in the service section */
+.service_section .card-body p {
+    color: gray; /* Set text color to gray */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+/* Style anchor tags in the service section */
+.service_section a {
+    background-color: gray; /* Set background color to gray */
+    color: white; /* Set text color to white */
+    width: 100%; /* Set width to 100% of the parent */
+    margin: 0; /* Remove default margin */
+    border-radius: 0; /* Remove border radius for sharp corners */
+    border: none; /* Remove default border */
+    padding: 10px; /* Add 10px padding */
+    font-weight: bold; /* Set font weight to bold */
+}
+
+/* Style the first column in the service section */
+.service_section .col-6:first-child {
+    padding-left: 12px; /* Add 12px left padding */
+    padding-right: 0; /* Remove right padding */
+    border-right: 2px solid white; /* Add a 2px white border to the right */
+}
+
+/* Style the last column in the service section */
+.service_section .col-6:last-child {
+    padding-right: 12px; /* Add 12px right padding */
+    padding-left: 0; /* Remove left padding */
+}
+
+/* Style the good-service section */
+.good-service {
+    margin-top: 40px; /* Add 40px top margin for spacing */
+}
+
+/* Style Font Awesome icons in the good-service section */
+.good-service .fa {
+    color: rgb(205, 182, 84); /* Set icon color to a shade of gold */
+    text-align: center; /* Center icon horizontally */
+    line-height: 80px; /* Center icon vertically with 80px line height */
+}
+
+/* Style columns in the good-service section */
+.good-service .col-md-4 {
+    padding-top: 40px; /* Add 40px top padding */
+    padding-right: 40px; /* Add 40px right padding */
+}
+
+/* Style the room section */
+.room_section {
+    background-color: black; /* Set background color to black */
+    margin-top: 80px; /* Add 80px top margin for spacing */
+    padding-bottom: 50px; /* Add 50px bottom padding */
+    text-align: center; /* Center content horizontally */
+}
+
+/* Style Font Awesome icons in the room section */
+.room_section .fa {
+    color: rgb(205, 182, 84); /* Set icon color to a shade of gold */
+    padding-right: 10px; /* Add 10px right padding */
+    font-weight: bold; /* Set font weight to bold */
+}
+
+/* Style cards in the room section */
+.room_section .card {
+    border-radius: 0; /* Remove border radius for sharp corners */
+    border: none; /* Remove default border */
+    height: 520px; /* Set fixed height to 520px */
+}
+
+/* Style images in the room section */
+.room_section img {
+    border-radius: 0; /* Remove border radius for sharp corners */
+}
+
+/* Style h1 elements in the room section */
+.room_section h1 {
+    padding-top: 50px; /* Add 50px top padding */
+    padding-bottom: 20px; /* Add 20px bottom padding */
+    color: rgb(242, 201, 21); /* Set text color to a brighter shade of gold */
+    font-weight: bold; /* Set font weight to bold */
+}
+
+/* Style h3 elements in the room section */
+.room_section h3 {
+    text-align: left; /* Align text to the left */
+}
+
+/* Style paragraph elements in the room section */
+.room_section p {
+    color: white; /* Set text color to white */
+    font-weight: bold; /* Set font weight to bold */
+    padding-bottom: 30px; /* Add 30px bottom padding */
+}
+
+/* Style paragraphs within card bodies in the room section */
+.room_section .card-body p {
+    color: gray; /* Set text color to gray */
+    padding: 0; /* Remove default padding */
+    font-weight: normal; /* Set normal font weight */
+    text-align: left; /* Align text to the left */
+}
+
+/* Style anchor tags in the room section */
+.room_section a {
+    margin-left: auto; /* Center horizontally */
+    margin-right: auto; /* Center horizontally */
+    width: 200px; /* Set fixed width to 200px */
+    border-radius: 0; /* Remove border radius for sharp corners */
+    background-color: rgb(205, 182, 84); /* Set background color to a shade of gold */
+    margin-bottom: 20px; /* Add 20px bottom margin */
+    border: none; /* Remove default border */
+}
+
+/* Style the background container */
+.background {
+    position: relative; /* Set position to relative for absolute children */
+}
+
+/* Style images in the background container */
+.background img {
+    width: 100%; /* Set image width to 100% of the parent */
+}
+
+/* Style the booking form */
+.book-form {
+    width: 60%; /* Set width to 60% of the parent */
+    position: absolute; /* Position form absolutely over the background */
+    top: 50%; /* Position vertically at 50% from the top */
+    left: 50%; /* Position horizontally at 50% from the left */
+    transform: translate(-50%, -50%); /* Center form both vertically and horizontally */
+    background-color: rgba(0, 0, 0, 0.5); /* Set semi-transparent black background */
+}
+
+/* Style h1 elements in the booking form */
+.book-form h1 {
+    text-align: center; /* Center text horizontally */
+    color: rgb(205, 182, 84); /* Set text color to a shade of gold */
+    padding: 50px 0 20px; /* Add 50px top, 0px sides, 20px bottom padding */
+}
+
+/* Style form labels in the booking form */
+.book-form .form-label {
+    color: white; /* Set text color to white */
+    font-weight: bold; /* Set font weight to bold */
+}
+
+/* Style form groups in the booking form */
+.book-form .mb-3 {
+    padding: 0 30px; /* Add 0px top/bottom and 30px left/right padding */
+}
+
+/* Style buttons in the booking form */
+.book-form button {
+    display: block; /* Make button a block-level element */
+    background-color: rgb(205, 182, 84); /* Set background color to a shade of gold */
+    color: white; /* Set text color to white */
+    font-weight: bold; /* Set font weight to bold */
+    width: 250px; /* Set fixed width to 250px */
+    border-radius: 5px; /* Add 5px border radius for rounded corners */
+    margin: 20px 0 50px; /* Add 20px top, 0px sides, 50px bottom margin */
+    margin-left: auto; /* Center horizontally */
+    margin-right: auto; /* Center horizontally */
+}
+
+/* Style input groups */
+.input-group {
+    padding-top: 20px; /* Add 20px top padding */
+}
+
+/* Style the news section */
+.news_section {
+    margin-top: 80px; /* Add 80px top margin for spacing */
+    text-align: center; /* Center content horizontally */
+}
+
+/* Style h1 elements in the news section */
+.news_section h1 {
+    color: rgb(204, 181, 80); /* Set text color to a shade of gold */
+    padding-bottom: 20px; /* Add 20px bottom padding */
+}
+
+/* Style cards in the news section */
+.news_section .card {
+    text-align: left; /* Align text to the left */
+    border-radius: 0; /* Remove border radius for sharp corners */
+    margin-bottom: 40px; /* Add 40px bottom margin */
+    height: 510px; /* Set fixed height to 510px */
+}
+
+/* Style images in the news section */
+.news_section img {
+    border-radius: 0; /* Remove border radius for sharp corners */
+    height: 250px; /* Set fixed image height to 250px */
+}
+
+/* Style horizontal rules in the news section */
+.news_section hr {
+    border: 2px solid gray; /* Set 2px gray border */
+    width: 10%; /* Set width to 10% of the parent */
+    opacity: 1; /* Set full opacity */
+}
+
+/* Style the news product container */
+.news_product {
+    position: relative; /* Set position to relative for absolute children */
+    margin-bottom: 40px; /* Add 40px bottom margin */
+}
+
+/* Style images in the news product container */
+.news_product img {
+    width: 100%; /* Set image width to 100% of the parent */
+}
+
+/* Style the news title overlay */
+.news-title {
+    padding-top: 10px; /* Add 10px top padding */
+    background-color: rgba(0, 0, 0, 0.5); /* Set semi-transparent black background */
+    color: white; /* Set text color to white */
+    width: 100%; /* Set width to 100% of the parent */
+    text-align: center; /* Center text horizontally */
+    position: absolute; /* Position title absolutely over the image */
+    bottom: 0; /* Align to the bottom of the parent */
+    font-weight: bold; /* Set font weight to bold */
+}
+
+/* Style the middle footer section */
+.middle-footer {
+    margin-top: 40px; /* Add 40px top margin for spacing */
+    padding-top: 40px; /* Add 40px top padding */
+    background-color: black; /* Set background color to black */
+    color: white; /* Set text color to white */
+    padding-bottom: 40px; /* Add 40px bottom padding */
+    border-bottom: 2px solid gray; /* Add a 2px gray border at the bottom */
+}
+
+/* Style images in the middle footer */
+.middle-footer img {
+    width: 200px; /* Set image width to 200px */
+    margin-bottom: 20px; /* Add 20px bottom margin */
+}
+
+/* Style h3 elements in the middle footer */
+.middle-footer h3 {
+    color: rgb(205, 182, 84); /* Set text color to a shade of gold */
+    padding-bottom: 30px; /* Add 30px bottom padding */
+}
+
+/* Style Font Awesome icons in the middle footer */
+.middle-footer .fa {
+    color: rgb(205, 182, 84); /* Set icon color to a shade of gold */
+    padding: 5px 10px; /* Add 5px top/bottom and 10px left/right padding */
+}
+
+/* Style images in the prize section */
+.prize img {
+    display: block; /* Make image a block-level element */
+    margin-left: auto; /* Center image horizontally */
+    margin-right: auto; /* Center image horizontally */
+    padding-top: 20px; /* Add 20px top padding */
+}
+
+/* Style input group text in the middle footer */
+.middle-footer .input-group-text {
+    background-color: black; /* Set background color to black */
+    border: none; /* Remove default border */
+}
+
+/* Style Font Awesome icons within input group text in the middle footer */
+.middle-footer .input-group-text .fa {
+    color: white; /* Set icon color to white */
+}
+
+/* Style the bottom footer section */
+.bot-footer {
+    background-color: black; /* Set background color to black */
+    color: white; /* Set text color to white */
+    text-align: center; /* Center content horizontally */
+}
+
+/* Style paragraphs in the bottom footer */
+.bot-footer p {
+    padding: 15px; /* Add 15px padding around the text */
+    margin: 0; /* Remove default margin */
+}
+
+/* Ensure the "go to top" button is hidden (repeated rule overrides previous) */
+.go-to-top {
+    display: none; /* Hide the "go to top" button */
+}
+
+/* Media query for screens smaller than 768px (mobile devices) */
+@media (max-width: 768px) {
+    /* Hide the top header on mobile */
+    .top-header {
+        display: none; /* Hide the top header section */
+    }
+
+    /* Hide specific columns in the middle header on mobile */
+    .mid-header .col-2,
+    .col-3 {
+        display: none; /* Hide col-2 and col-3 elements */
+    }
+
+    /* Style the middle header for mobile */
+    .mid-header {
+        width: 100%; /* Set width to 100% of the viewport */
+        position: fixed; /* Fix the header to the top of the viewport */
+        z-index: 10; /* Ensure header appears above other content */
+    }
+
+    /* Show the bars icon on mobile */
+    .bars {
+        padding-top: 20px; /* Add 20px top padding */
+        display: block; /* Display the bars icon */
+    }
+
+    /* Show the close icon on mobile */
+    .close {
+        display: block; /* Display the close icon */
+    }
+
+    /* Add top padding to the home section to account for fixed header */
+    .home {
+        padding-top: 80px; /* Add 80px top padding */
+    }
+
+    /* Style the main menu for mobile */
+    .main-menu {
+        height: 1000px; /* Set a large height to accommodate menu items */
+        background-color: rgba(0, 0, 0, 0.5); /* Set semi-transparent black background */
+        position: relative; /* Set position to relative */
+        display: block; /* Change to block layout for vertical stacking */
+        z-index: 10; /* Ensure menu appears above other content */
+        top: 0; /* Align to the top */
+        left: -15px; /* Position slightly off-screen to the left */
+        transform: translateX(-100%); /* Hide menu off-screen by default */
+    }
+
+    /* Style the sub-menu for mobile */
+    .sub-menu {
+        background-color: transparent; /* Remove background color */
+        top: 0; /* Align to the top of the parent */
+        position: relative; /* Change to relative positioning */
+    }
+
+    /* Show the main menu when active class is applied */
+    .main-menu.active {
+        transform: translateX(0); /* Slide menu into view */
+    }
+
+    /* Add bottom margin to cards on mobile */
+    .card {
+        margin-bottom: 20px; /* Add 20px bottom margin */
+    }
+
+    /* Set height for background images on mobile */
+    .background img {
+        height: 800px; /* Set image height to 800px */
+    }
+
+    /* Adjust booking form width on mobile */
+    .book-form {
+        width: 90%; /* Set width to 90% of the parent */
+    }
+
+    /* Center text in the middle footer on mobile */
+    .middle-footer {
+        text-align: center; /* Center content horizontally */
+    }
+
+    /* Align paragraphs to the left in the middle footer on mobile */
+    .middle-footer p {
+        text-align: left; /* Align text to the left */
+    }
+
+    /* Style h3 elements in the middle footer on mobile */
+    .middle-footer h3 {
+        padding-bottom: 0; /* Remove bottom padding */
+        padding-top: 30px; /* Add 30px top padding */
+    }
+}
